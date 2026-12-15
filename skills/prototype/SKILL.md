@@ -58,7 +58,8 @@ Give this section whole to each sub-agent.
    - on another subject's `exp/` branch: switch to the main branch, then as below;
    - on the main branch: `git pull --ff-only`, then `git switch -c <branch>`;
    - on another branch (e.g. one holding a setup that isn't merged yet): ask whether to branch from it or from the main branch, and wait. Branching from the main branch needs the setup file there too.
-5. Resuming: read the variant list and `git log <main branch>..HEAD --oneline`, list the variants (letter, name, summary), then follow the dev's instruction, or ask what's next.
+5. After switching branches, read `PROTOTYPES.md` again: the branch's own copy is the one that counts.
+6. Resuming: read the variant list and `git log <main branch>..HEAD --oneline`, list the variants (letter, name, summary), then follow the dev's instruction, or ask what's next.
 
 ## Before the first variants
 
@@ -96,7 +97,7 @@ Then do "Each round".
 ## Each round
 
 1. Run `PROTOTYPES.md`'s "Render check" and fix what fails. Only you run it, never a sub-agent, so parallel builds don't collide.
-2. Commit on the `exp/` branch with `git commit --no-verify`. This is authorised here: prototype code fails the project's hooks by design, and `PROTOTYPES.md`'s "Commit hooks" says which ones it skips. Stage only the prototype area and the mount. The message, always, whatever the **Commit messages** setting, passed with `-F` from a temporary file: an imperative title with the issue number when there is one (`Add prototype variants A to C (#42)`, `Clone B as E with weekly grouping (#42)`), a short body, and the `Co-Authored-By` trailer from this session's attribution instructions.
+2. Commit on the `exp/` branch with `git commit --no-verify`. This is authorised here: prototype code fails the project's hooks by design, and `PROTOTYPES.md`'s "Commit hooks" says which ones it skips. Stage only the prototype area and the mount; if `git status` then shows anything else changed (build output, a lockfile), restore or remove it, so the tree stays clean. The message, always, whatever the **Commit messages** setting, passed with `-F` from a temporary file: an imperative title with the issue number when there is one (`Add prototype variants A to C (#42)`, `Clone B as E with weekly grouping (#42)`), a short body, and the `Co-Authored-By` trailer from this session's attribution instructions.
 3. Present each new or changed variant:
    ```
    A · <name>: <one-line summary>
@@ -142,6 +143,6 @@ When the dev wraps up, by choosing a variant or a combination, or by dropping th
    **Open questions:** for `/grill-me`.
    ````
 5. Show it to the dev. Once they're happy with it, and with their OK, push the tag (`git push origin <tag>`): the only thing this skill ever pushes. Without the push, the tag lives only in this clone: say so in the summary's Reference. Then write the summary to a temporary file outside the repo (the session's scratchpad directory) and post it: `gh issue comment <number> --body-file <file>`. Suggest adding screenshots of the chosen variant to the comment on GitHub, which `gh` can't upload. With no issue, give the dev the summary instead.
-6. Switch back to the main branch: everything is committed, so the tree is clean. `/grill-me` and `/to-issues`, run next in this conversation, then don't mistake prototype code for the project's. Tell the dev that deleting the `exp/` branch once they no longer need it is their call: the tag keeps the chosen state.
+6. Switch back to the main branch, or to the branch the `exp/` branch started from when it wasn't the main branch: everything is committed, so the tree is clean. `/grill-me` and `/to-issues`, run next in this conversation, then don't mistake prototype code for the project's. Tell the dev that deleting the `exp/` branch once they no longer need it is their call: the tag keeps the chosen state.
 
 What comes next is the dev's call, usually `/grill-me` on the chosen direction, then `/to-issues`. `/work-on-issue` then builds it properly on its own branch, reading the tag as a reference.
