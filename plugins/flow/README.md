@@ -22,6 +22,7 @@ Skills answer to their short name (`/grill-me`), or to `/flow:grill-me` when ano
 |---|---|
 | `/brainstorm [issue number \| your first thoughts]` | Widens before anything is chosen: about three isolated sub-agents each propose options from a different angle, merged into 3 to 5 options that differ in kind, then steered by the dev. Ends with a summary posted on the issue. |
 | `/grill-me [issue number \| your plan]` | Interviews the dev about a plan, in rounds of numbered questions with recommended answers, until every decision is made. Writes nothing. |
+| `/to-issues [issue number]` | Turns what the conversation settled into one issue, or a parent issue with ordered sub-issues, after one round of questions on the shape and every open detail. Each body stands on its own for a fresh session: goal, scope, out of scope, open details, and checks for when it's done. |
 
 ## Project settings
 
@@ -34,9 +35,13 @@ Settings for the `flow` plugin (https://github.com/drosidis/skills/tree/main/plu
 
 - **Glossary:** `docs/glossary.md`
 - **Decision records:** ADRs in `docs/decisions/`, cited as `ADR-NNNN`; a changed decision gets a new ADR superseding the old one
+- **Checks:** see Common commands
+- **Writing:** British English, no em dashes, markdown not hard-wrapped
 ```
 
 | Setting | Used by | Without it |
 |---|---|---|
-| Glossary | `/brainstorm`, `/grill-me` | The terms the code and docs already use. |
-| Decision records | `/brainstorm`, `/grill-me` | The code and CLAUDE.md are the record. |
+| Glossary | `/brainstorm`, `/grill-me`, `/to-issues` | The terms the code and docs already use. |
+| Decision records: where they live, how they're cited, how a changed decision is recorded | `/brainstorm`, `/grill-me`, `/to-issues` | The code and CLAUDE.md are the record, and each issue's Decisions section records new decisions. |
+| Checks: lint, format, typecheck and test commands | `/to-issues` | Those that CLAUDE.md, `package.json` or the README name. |
+| Writing: rules for prose the skills write | `/to-issues` | Only what CLAUDE.md already says. |
