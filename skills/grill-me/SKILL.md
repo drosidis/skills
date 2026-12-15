@@ -1,6 +1,6 @@
 ---
 name: grill-me
-description: Interview the dev about a plan or design, round by round, until you share one understanding of it, before any code is written.
+description: Interview the dev about a plan, round by round, until nothing is silently assumed.
 argument-hint: '[issue number | your plan]'
 disable-model-invocation: true
 ---

@@ -1,6 +1,6 @@
 ---
 name: brainstorm
-description: Explore the possible solutions to a problem, from a GitHub issue or a raw idea, before any direction is chosen; ends with a summary posted on the issue.
+description: Explore different solutions to an issue or idea, before any is chosen.
 argument-hint: '[issue number | your first thoughts]'
 disable-model-invocation: true
 ---
