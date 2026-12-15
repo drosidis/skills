@@ -1,6 +1,6 @@
 # drosidis/skills
 
-A public Claude Code plugin, `flow`: a development workflow built on GitHub issues, as skills the dev starts by hand (`/brainstorm`, `/grill-me`, `/to-issues`, `/work-on-issue`; `/prototype` (#5) and a git guard (#6) are on hold). It is also a showcase of how its author works with AI coding assistants, so it is read by strangers: keep it clear, small and finished.
+A public Claude Code plugin, `flow`: a development workflow built on GitHub issues, as skills the dev starts by hand (`/brainstorm`, `/prototype`, `/grill-me`, `/to-issues`, `/work-on-issue` and `/setup-prototype`). It is also a showcase of how its author works with AI coding assistants, so it is read by strangers: keep it clear, small and finished.
 
 The repo is both the plugin and its own marketplace, `drosidis`: `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`, whose one entry points at the repo root (`"source": "./"`), with the skills in `skills/`. If an unrelated plugin is ever added, `flow` moves into `plugins/flow/` and the marketplace entry's `source` follows it; until then, keep the flat layout. The plugin's name is its install identity (`/plugin install flow@drosidis`) and the prefix of its skills (`/flow:grill-me`), so it never changes.
 
@@ -8,7 +8,7 @@ The repo is both the plugin and its own marketplace, `drosidis`: `.claude-plugin
 
 - A skill is `skills/<name>/SKILL.md`, with `name`, `description`, `argument-hint` and `disable-model-invocation: true` in its frontmatter: every `flow` skill is started by the dev, never by the model. Keep a skill under 500 lines.
 - Skills assume nothing about a project's stack, language, domain or layout. What's specific to a project comes from the "Workflow skills" section of that project's CLAUDE.md. Every setting is optional and has a default, and the settings are documented in one place, the "Project settings" section of `README.md` (setting, used by, without it), which skills link to as https://github.com/drosidis/skills#project-settings. A skill lists the settings it reads, with their defaults, in its own "Project settings" section. A new setting goes in the table and in every skill that reads it.
-- `flow`'s fixed requirements, not settings: git, GitHub Issues with sub-issues, and `gh` 2.94.0 or later.
+- `flow`'s fixed requirements, not settings: git, GitHub Issues with sub-issues, `gh` 2.94.0 or later and, for `/prototype`, a prototype setup written by `/setup-prototype`.
 - Skills call the person running the session "the dev", and refer to each other by short name (`/grill-me`).
 - Examples in skills and docs are invented and generic (`Add CSV export`, `#42`). Never name or describe a real project the skills are used in, or its domain: this repo is public, those projects may not be. The one exception is the author's own introduction at the top of `README.md`.
 

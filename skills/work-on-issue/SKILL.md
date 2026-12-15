@@ -42,7 +42,7 @@ From the "Workflow skills" section of the project's CLAUDE.md (see https://githu
 
 For each sub-issue in order (a single issue is one step):
 
-1. Read its body, everything its "Read first" names (decision records, skills to load, code), and the code it will change. Bodies can drift from the code; where the drift is small, follow the code.
+1. Read its body, everything its "Read first" names (decision records, skills to load, code), and the code it will change. Bodies can drift from the code; where the drift is small, follow the code. A `proto/` tag in "Read first" is a prototype to follow, not code to ship: read it with `git show <tag>:<path>` (a folder's path lists its files), after `git fetch origin tag <tag>` when it isn't in this clone yet. Never check it out, merge it or cherry-pick it.
 2. Settle its open details (below).
 3. Do its Scope, and nothing in its Out of scope.
 4. Run its "Done when" checks: the project's checks, and requests against the running app where you can make them. Fix what fails. Note any check you can't run (e.g. one needing a logged-in browser) for the pull request.
