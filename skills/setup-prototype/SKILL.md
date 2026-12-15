@@ -35,7 +35,7 @@ A `# Prototype setup` title, one line saying the file is written by `/setup-prot
 2. **Variant routing:** which of the two the project is.
    - An app with routes: each variant is a route under `/prototype/<letter>`, and `/prototype` leads to the first.
    - A site of pages: each variant's pages sit under `/prototype/<letter>/`.
-3. **Switcher:** how the switcher is added: a component in the app's shell around the prototype routes, or a script and stylesheet that each prototype page includes.
+3. **Switcher:** how the switcher is added, inside the prototype area: a component around the prototype routes, rendered within the app's shell, or a script and stylesheet that each prototype page includes.
 4. **Model source:** how the switcher shows a variant's model source: the bundler's raw-text import where there is one, otherwise a string in the variant list.
 5. **Visual style:** where the look comes from: theme, design tokens, CSS variables, global styles, the app shell. Give paths, so that a sub-agent can read them.
 6. **Running the app:** the commands that start it, the prototype area's full URL (with any base path or hash), and where a login comes from when the app needs one (a seed file, an environment variable, a section of the docs). Never the password or token itself: the file is committed.
