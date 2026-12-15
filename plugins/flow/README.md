@@ -35,7 +35,7 @@ The skills read what's specific to a project from a "Workflow skills" section in
 Settings for the `flow` plugin (https://github.com/drosidis/skills/tree/main/plugins/flow).
 
 - **Main branch:** `main`
-- **Work branches:** `feat/<number>_<short_snake_case_title>`
+- **Work branches:** `<number>-<short-kebab-title>`
 - **Commit messages:** see Conventions, Commit messages
 - **Glossary:** `docs/glossary.md`
 - **Decision records:** ADRs in `docs/decisions/`, cited as `ADR-NNNN`; a changed decision gets a new ADR superseding the old one
@@ -46,7 +46,7 @@ Settings for the `flow` plugin (https://github.com/drosidis/skills/tree/main/plu
 | Setting | Used by | Without it |
 |---|---|---|
 | Main branch | `/work-on-issue` | The repository's default branch on GitHub. |
-| Work branches | `/work-on-issue` | `feat/<number>_<short_snake_case_title>`. |
+| Work branches | `/work-on-issue` | `<number>-<short-kebab-title>`, e.g. `42-add-csv-export`: the name GitHub itself suggests for an issue's branch. |
 | Commit messages | `/work-on-issue` | An imperative title ending with `(#<issue number>)`, a short body, and the `Co-Authored-By` trailer. |
 | Glossary | `/brainstorm`, `/grill-me`, `/to-issues` | The terms the code and docs already use. |
 | Decision records: where they live, how they're cited, how a changed decision is recorded | `/brainstorm`, `/grill-me`, `/to-issues`, `/work-on-issue` | The code and CLAUDE.md are the record, and each issue's Decisions section records new decisions. |

@@ -14,7 +14,7 @@ Arguments: `$ARGUMENTS`
 From the "Workflow skills" section of the project's CLAUDE.md (see https://github.com/drosidis/skills/tree/main/plugins/flow):
 
 - **Main branch:** the branch work starts from and pull requests target. Without it, the repository's default branch: `gh repo view --json defaultBranchRef --jq .defaultBranchRef.name`.
-- **Work branches:** how the branch is named. Without it, `feat/<number>_<short_snake_case_title>`, e.g. `feat/42_csv_export`.
+- **Work branches:** how the branch is named. Without it, `<number>-<short-kebab-title>`, e.g. `42-add-csv-export`: the name GitHub itself suggests for an issue's branch.
 - **Commit messages:** their shape. Without it, the shape under "Each step".
 - **Checks:** the lint, format, typecheck and test commands. Without them, use those that CLAUDE.md, `package.json` or the README name; with none found, say so in the pull request.
 - **Decision records:** where the project's accepted decisions live (e.g. ADRs). Without them, the issue bodies and the pull request are the record.
@@ -35,7 +35,7 @@ From the "Workflow skills" section of the project's CLAUDE.md (see https://githu
 ## Starting
 
 1. Run `git status`. If the working tree isn't clean, stop and say so.
-2. The branch is named from the parent (or single) issue's number and title. If a branch for this issue already exists (e.g. `git branch --list "feat/<number>_*"`), switch to it (`git switch <branch>`) and resume: skip every sub-issue that already has a commit on it, found by its `(#<sub-issue number>)` in `git log <main branch>..HEAD --oneline`.
+2. The branch is named from the parent (or single) issue's number and title. If a branch for this issue already exists (e.g. `git branch --list "<number>-*"`), switch to it (`git switch <branch>`) and resume: skip every sub-issue that already has a commit on it, found by its `(#<sub-issue number>)` in `git log <main branch>..HEAD --oneline`.
 3. Otherwise you must be on the main branch: run `git pull --ff-only`, then `git switch -c <branch>`. If you're on another branch, or the pull fails, stop and say why.
 
 ## Each step

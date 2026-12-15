@@ -35,7 +35,7 @@ British English, no em dashes, and markdown not hard-wrapped: write flowing para
 Settings for the `flow` plugin (https://github.com/drosidis/skills/tree/main/plugins/flow), when it's used on this repo.
 
 - **Main branch:** `main`
-- **Work branches:** `feat/<number>_<short_snake_case_title>`
+- **Work branches:** `<number>-<short-kebab-title>`, e.g. `42-add-csv-export`, or `<short-kebab-title>` for a change without an issue
 - **Commit messages:** see Workflow
 - **Checks:** see Checks
 - **Glossary:** none
