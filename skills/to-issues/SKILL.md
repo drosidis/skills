@@ -89,6 +89,7 @@ Checks a dev can actually run (requests and their responses, what the UI shows),
 A single issue: the parent's "Decisions" section, then the sub-issue sections.
 
 - **Recording decisions:** sub-issue 01 (or, for a single issue, its Scope) spells out each decision record, glossary and CLAUDE.md change, so they land in the same pull request as the code. Refer to a new decision record by what it decides ("the decision record written by sub-issue 01"), never by a number: the number is picked when the work runs, so two pieces of work in flight don't claim the same one.
+- **A prototype:** when a `/prototype` summary among the issue's comments has a **Reference** (a `proto/` tag and a folder), the sub-issue that builds the UI lists both in "Read first", as a reference, not code to copy: "`proto/42-c`, `src/prototype/c/`: follow its layout, look and data model; build it with the project's own components and rules".
 - Put a reminder the dev asks for into the issue where it applies, in both Scope and Done when, so it can't be skipped.
 - Cite decision records the way the project's settings say, with a section name when that helps. Don't cite line numbers: they drift.
 - Follow the project's writing rules.
