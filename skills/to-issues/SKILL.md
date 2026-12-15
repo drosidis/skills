@@ -1,6 +1,6 @@
 ---
 name: to-issues
-description: Turn the work settled in the current conversation into a GitHub issue, or a parent issue with sub-issues, each standing on its own for a future Claude Code session.
+description: Turn what this conversation settled into self-contained GitHub issues, with sub-issues for large work.
 argument-hint: '[issue number]'
 disable-model-invocation: true
 ---

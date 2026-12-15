@@ -1,6 +1,6 @@
 ---
 name: setup-prototype
-description: Record how throwaway prototypes are mounted, routed, switched, styled, started and checked in this project, in the setup file that /prototype reads.
+description: Record how this project mounts, routes, styles, starts and checks prototypes, for /prototype.
 argument-hint: '[instructions]'
 disable-model-invocation: true
 ---

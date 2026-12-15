@@ -1,6 +1,6 @@
 ---
 name: work-on-issue
-description: Implement a GitHub issue, or each of its sub-issues in order, on its own branch with one reviewed commit per sub-issue, then push and open a draft pull request. Never merges.
+description: Implement an issue as a draft pull request, one reviewed commit per sub-issue. Never merges.
 argument-hint: <issue number> [instructions]
 disable-model-invocation: true
 ---

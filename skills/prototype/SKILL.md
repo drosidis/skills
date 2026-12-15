@@ -1,6 +1,6 @@
 ---
 name: prototype
-description: Build throwaway, clickable variants of a UI and its data side by side in the real app, on a local exp/ branch that's never merged; ends with a summary on the issue and a tag on the chosen variant.
+description: Build throwaway, clickable UI variants side by side in the real app, until one wins.
 argument-hint: '[issue number | your idea | instruction]'
 disable-model-invocation: true
 ---
