@@ -20,6 +20,7 @@ Skills answer to their short name (`/grill-me`), or to `/flow:grill-me` when ano
 
 | Skill | What it does |
 |---|---|
+| `/brainstorm [issue number \| your first thoughts]` | Widens before anything is chosen: about three isolated sub-agents each propose options from a different angle, merged into 3 to 5 options that differ in kind, then steered by the dev. Ends with a summary posted on the issue. |
 | `/grill-me [issue number \| your plan]` | Interviews the dev about a plan, in rounds of numbered questions with recommended answers, until every decision is made. Writes nothing. |
 
 ## Project settings
@@ -37,5 +38,5 @@ Settings for the `flow` plugin (https://github.com/drosidis/skills/tree/main/plu
 
 | Setting | Used by | Without it |
 |---|---|---|
-| Glossary | `/grill-me` | The terms the code and docs already use. |
-| Decision records | `/grill-me` | The code and CLAUDE.md are the record. |
+| Glossary | `/brainstorm`, `/grill-me` | The terms the code and docs already use. |
+| Decision records | `/brainstorm`, `/grill-me` | The code and CLAUDE.md are the record. |
