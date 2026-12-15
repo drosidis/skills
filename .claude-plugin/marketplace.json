@@ -1,0 +1,14 @@
+{
+  "name": "drosidis",
+  "description": "Claude Code plugins by Yannis Drosidis",
+  "owner": {
+    "name": "Yannis Drosidis"
+  },
+  "plugins": [
+    {
+      "name": "flow",
+      "source": "./plugins/flow",
+      "description": "A development workflow built on GitHub issues: brainstorm, prototype, grill the plan, write the issues, then implement them as a draft pull request."
+    }
+  ]
+}
