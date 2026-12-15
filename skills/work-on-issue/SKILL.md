@@ -11,7 +11,7 @@ Arguments: `$ARGUMENTS`
 
 ## Project settings
 
-From the "Workflow skills" section of the project's CLAUDE.md (see https://github.com/drosidis/skills/tree/main/plugins/flow):
+From the "Workflow skills" section of the project's CLAUDE.md (see https://github.com/drosidis/skills#project-settings):
 
 - **Main branch:** the branch work starts from and pull requests target. Without it, the repository's default branch: `gh repo view --json defaultBranchRef --jq .defaultBranchRef.name`.
 - **Work branches:** how the branch is named. Without it, `<number>-<short-kebab-title>`, e.g. `42-add-csv-export`: the name GitHub itself suggests for an issue's branch.
