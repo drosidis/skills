@@ -11,7 +11,7 @@ Arguments: `$ARGUMENTS`
 
 ## Project settings
 
-From the "Workflow skills" section of the project's CLAUDE.md (see https://github.com/drosidis/skills/tree/main/plugins/flow):
+From the "Workflow skills" section of the project's CLAUDE.md (see https://github.com/drosidis/skills#project-settings):
 
 - **Glossary:** the file defining the project's terms. Without one, use the terms the code and docs already use.
 - **Decision records:** where the project's accepted decisions live (e.g. ADRs). Without them, the code and CLAUDE.md are the record.

@@ -6,7 +6,7 @@
     "name": "Yannis Drosidis",
     "url": "https://github.com/drosidis"
   },
-  "homepage": "https://github.com/drosidis/skills/tree/main/plugins/flow",
+  "homepage": "https://github.com/drosidis/skills",
   "repository": "https://github.com/drosidis/skills",
   "license": "MIT",
   "keywords": ["workflow", "github-issues", "planning", "brainstorming", "prototyping", "pull-requests"]
