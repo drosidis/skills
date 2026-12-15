@@ -18,7 +18,7 @@ From the "Workflow skills" section of the project's CLAUDE.md (see https://githu
 
 ## Before the first round
 
-- An argument starting with a number (`42`, `#42`) is a GitHub issue: read its body and every comment, `gh issue view <number> --comments`. Comments may hold `/brainstorm` and `/prototype` summaries; start from the direction they settled on. Anything else is the dev's plan. With no argument, use what this conversation has been about.
+- An argument starting with a number (`42`, `#42`) is a GitHub issue: read its body and every comment, `gh issue view <number> --comments`. Comments may hold `/brainstorm` summaries; start from the direction they settled on. Anything else is the dev's plan. With no argument, use what this conversation has been about.
 - Read the glossary, the decision records that touch the area, and the relevant code. Ground every question in what's already there. Don't re-ask what a decision record has already settled; if the plan contradicts one, raise that as a question.
 
 ## The design tree
@@ -49,7 +49,7 @@ Number each question, give it a title, and give your recommended answer. Word ea
 
 Finding facts is your job, never the dev's. Look them up yourself in the code and docs; don't ask the dev anything you could find out. Dispatch a sub-agent only for a broad search, and while it runs, ask the rest of the frontier: only the questions that depend on it wait.
 
-Decisions are the dev's. Put each one to them and wait; never answer your own question. When a question can't be settled by talking (how a screen should look or feel), say so and suggest `/prototype` rather than guessing.
+Decisions are the dev's. Put each one to them and wait; never answer your own question. When a question can't be settled by talking (how a screen should look or feel), say so and suggest a quick mock-up or prototype rather than guessing.
 
 Aim to leave nothing open that the dev could answer now. Only a detail that the session doing the work could know (it depends on code not written yet) may stay open; say so when you leave it.
 

@@ -2,7 +2,7 @@
 
 A public catalogue of Claude Code plugins: a marketplace named `drosidis` (`.claude-plugin/marketplace.json`) whose plugins live under `plugins/`. It is also a showcase of how its author works with AI coding assistants, so it is read by strangers: keep it clear, small and finished.
 
-So far it holds one plugin, `flow` (`plugins/flow/`): a development workflow built on GitHub issues, as five skills the dev starts by hand (`/brainstorm`, `/prototype`, `/grill-me`, `/to-issues`, `/work-on-issue`). Unrelated skills added later become further plugins under `plugins/`, not part of `flow`. A plugin's name is its install identity (`/plugin install flow@drosidis`) and the prefix of its skills (`/flow:grill-me`), so it never changes.
+So far it holds one plugin, `flow` (`plugins/flow/`): a development workflow built on GitHub issues, as four skills the dev starts by hand (`/brainstorm`, `/grill-me`, `/to-issues`, `/work-on-issue`). A `/prototype` skill (#5) and a git guard (#6) are planned for a later version. Unrelated skills added later become further plugins under `plugins/`, not part of `flow`. A plugin's name is its install identity (`/plugin install flow@drosidis`) and the prefix of its skills (`/flow:grill-me`), so it never changes.
 
 ## Writing a skill
 

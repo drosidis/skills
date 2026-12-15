@@ -18,7 +18,7 @@ From the "Workflow skills" section of the project's CLAUDE.md (see https://githu
 
 ## Starting point
 
-- An argument starting with a number (`42`, `#42`) is a GitHub issue. Read its body and every comment: `gh issue view <number> --comments`. Comments may hold the summaries of earlier `/brainstorm` and `/prototype` sessions: start from where they landed, and don't propose an option they rejected again without a new argument for it.
+- An argument starting with a number (`42`, `#42`) is a GitHub issue. Read its body and every comment: `gh issue view <number> --comments`. Comments may hold the summaries of earlier `/brainstorm` sessions: start from where they landed, and don't propose an option they rejected again without a new argument for it.
 - Anything else is the dev's raw idea or first thoughts.
 - With no argument, ask the dev for the problem.
 
@@ -60,7 +60,7 @@ Present the options unranked. Keep your own opinion until the end of the session
 
 ## Steering
 
-The dev steers in plain language: "go deeper on B", "combine A and C", "what if we drop X?", "more options". Run later rounds inline, unless the dev asks for fresh sub-agents. You may search the web for prior art. When a question can only be settled by seeing something (how a screen looks or feels), suggest `/prototype` rather than arguing about it.
+The dev steers in plain language: "go deeper on B", "combine A and C", "what if we drop X?", "more options". Run later rounds inline, unless the dev asks for fresh sub-agents. You may search the web for prior art. When a question can only be settled by seeing something (how a screen looks or feels), suggest a quick mock-up or prototype rather than arguing about it.
 
 ## Finishing
 
@@ -86,4 +86,4 @@ When the dev wraps up:
 3. Show it to the dev. Once they're happy with it, write it to a temporary file outside the repo (the session's scratchpad directory) and post it: `gh issue comment <number> --body-file <file>`.
 4. If the session started from a raw idea, offer to create the issue: a short imperative title, the problem statement as its body (`gh issue create --title <title> --body-file <file>`), then the summary as its first comment. Give the dev its link.
 
-What comes next is the dev's call: another `/brainstorm`, `/prototype` once a UI direction has emerged, or `/grill-me` on the chosen direction.
+What comes next is the dev's call: another `/brainstorm`, or `/grill-me` on the chosen direction.

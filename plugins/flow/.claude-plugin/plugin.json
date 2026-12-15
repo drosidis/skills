@@ -1,6 +1,6 @@
 {
   "name": "flow",
-  "description": "A development workflow built on GitHub issues: brainstorm, prototype, grill the plan, write the issues, then implement them as a draft pull request.",
+  "description": "A development workflow built on GitHub issues: brainstorm, grill the plan, write the issues, then implement them as a draft pull request.",
   "version": "0.1.0",
   "author": {
     "name": "Yannis Drosidis",
@@ -9,5 +9,5 @@
   "homepage": "https://github.com/drosidis/skills/tree/main/plugins/flow",
   "repository": "https://github.com/drosidis/skills",
   "license": "MIT",
-  "keywords": ["workflow", "github-issues", "planning", "brainstorming", "prototyping", "pull-requests"]
+  "keywords": ["workflow", "github-issues", "planning", "brainstorming", "pull-requests"]
 }
