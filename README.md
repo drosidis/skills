@@ -98,7 +98,7 @@ Settings for the `flow` plugin (https://github.com/drosidis/skills#project-setti
 | Glossary | `/brainstorm`, `/prototype`, `/grill-me`, `/to-issues` | The terms the code and docs already use. |
 | Decision records: where they live, how they're cited, how a changed decision is recorded | `/brainstorm`, `/prototype`, `/grill-me`, `/to-issues`, `/work-on-issue` | The code and CLAUDE.md are the record, and each issue's Decisions section records new decisions. |
 | Checks: lint, format, typecheck and test commands | `/to-issues`, `/work-on-issue` | Those that CLAUDE.md, `package.json` or the README name. |
-| Writing: rules for prose the skills write | `/prototype`, `/to-issues`, `/work-on-issue` | Only what CLAUDE.md already says. |
+| Writing: rules for prose the skills write | `/brainstorm`, `/setup-prototype`, `/prototype`, `/to-issues`, `/work-on-issue` | Only what CLAUDE.md already says. |
 | Prototype setup: the file holding how prototypes work in this project | `/setup-prototype`, `/prototype` | `PROTOTYPES.md` at the repo root. |
 
 ## Licence

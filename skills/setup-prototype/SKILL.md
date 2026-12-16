@@ -15,6 +15,7 @@ From the "Workflow skills" section of the project's CLAUDE.md (see https://githu
 
 - **Prototype setup:** the file you write. Without it, `PROTOTYPES.md` at the repo root.
 - **Main branch:** where the file must be committed for `/prototype` to find it on new `exp/` branches. Without it, the repository's default branch: `gh repo view --json defaultBranchRef --jq .defaultBranchRef.name`.
+- **Writing:** rules for the file's prose. Without them, only what CLAUDE.md already says.
 
 ## Arguments
 
