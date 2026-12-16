@@ -35,7 +35,7 @@ From the "Workflow skills" section of the project's CLAUDE.md (see https://githu
 ## Starting
 
 1. Run `git status`. If the working tree isn't clean, stop and say so.
-2. The branch is named from the parent (or single) issue's number and title. If a branch for this issue already exists (e.g. `git branch --list "<number>-*"`), switch to it (`git switch <branch>`) and resume: skip every sub-issue that already has a commit on it, found by its `(#<sub-issue number>)` in `git log <main branch>..HEAD --oneline`.
+2. The branch is named from the parent (or single) issue's number and title, the way **Work branches** says. If a branch for this issue already exists, switch to it (`git switch <branch>`) and resume. Look for it with that pattern, the number filled in and the title as a wildcard: `git branch --list "<number>-*"` by default, `git branch --list "feat/<number>_*"` for `feat/<number>_<title>`. To resume, skip every sub-issue that already has a commit on it, found by its `(#<sub-issue number>)` in `git log <main branch>..HEAD --oneline`.
 3. Otherwise you must be on the main branch: run `git pull --ff-only`, then `git switch -c <branch>`. If you're on another branch, or the pull fails, stop and say why.
 
 ## Each step
